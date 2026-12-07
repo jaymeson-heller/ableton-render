@@ -1,0 +1,24 @@
+ableton-render
+==============
+
+Copyright (c) 2026 Jaymeson Heller
+
+This project is not affiliated with, endorsed by or supported by Ableton AG or
+Xfer Records. "Ableton", "Live", "Serum" and related names are trademarks of
+their respective owners.
+
+No Ableton Live application, binary, resource bundle or factory content is
+included in this repository. The worker clone described in
+docs/render-worker.md is created on the user's machine from their own licensed
+installation at run time.
+
+No Serum preset, wavetable, plugin state, sample or audio file is included.
+The Serum 2 container format is documented for interoperability; Serum 2 itself
+is commercial software from Xfer Records and requires a separate licence.
+
+No sample library content, project file, audio render or licence key is
+redistributed here.
+
+The software is provided under the MIT licence in LICENSE, without warranty.
+The file formats and the accessibility mapping documented here are
+undocumented and may change without notice.

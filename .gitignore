@@ -1,0 +1,22 @@
+# Worker bundles and sandboxes. Rebuilt on demand, about 2.3 GB each.
+.worker/
+
+# Compiled accessibility helper. Build with bin/build-ax.sh.
+bin/ax
+
+# Renders and Live sets are never committed.
+*.wav
+*.aiff
+*.als
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
